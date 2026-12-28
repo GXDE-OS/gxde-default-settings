@@ -1,7 +1,7 @@
 # Maintainer: CharOfString <root@charofstring.cc>
 pkgbase=gxde-default-settings
 pkgname=('gxde-default-settings' 'gxde-default-settings-tuning')
-pkgver=2026.06.25
+pkgver=2026.12.28
 pkgrel=1
 pkgdesc='GXDE default settings'
 arch=('any')

@@ -1,0 +1,8 @@
+# GXDE：默认 Ctrl+Shift 在输入法之间前后切换。
+# 用户自己的 ~/.config/fcitx5/config 优先。
+# 默认只有键盘和 WowType，两项时两个方向都是切换。
+[Hotkey/EnumerateForwardKeys]
+0=Control+Shift_L
+
+[Hotkey/EnumerateBackwardKeys]
+0=Control+Shift_R

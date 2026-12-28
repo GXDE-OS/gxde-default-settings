@@ -1,3 +1,11 @@
+gxde-default-settings (2026.12.28-1) UNRELEASED; urgency=medium
+
+  [ shenmo ]
+  * 首次登录欢迎程序自启：dde-first-run.desktop 的 OnlyShowIn 补上 GXDE。
+  * 增加系统级 fcitx5 默认配置：Ctrl+Shift 在输入法之间前后切换。
+
+ -- shenmo <shenmo@spark-app.store>  Mon, 28 Dec 2026 23:46:00 +0800
+
 gxde-default-settings (2026.06.25-1) UNRELEASED; urgency=medium
 
   [ gfdgd_xi ]
